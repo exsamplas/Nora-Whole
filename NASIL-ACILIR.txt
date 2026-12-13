@@ -1,0 +1,11 @@
+NORA WHOLE - ACILIS SAYFASI
+
+1) Bu ZIP dosyasini Nora Whole klasorune cikartin.
+2) Klasorun icinde index.html dosyasini goreceksiniz.
+3) BASLAT.bat dosyasina cift tiklayin. Sayfa varsayilan tarayicida acilir.
+   Alternatif: index.html dosyasina cift tiklayin.
+
+ONEMLI: Bu proje statik HTML/CSS/JS sitesidir. npm install veya npm run web komutlari GEREKMEZ.
+
+GitHub'a yuklerken index.html, styles.css, script.js, assets klasoru ve diger dosyalari
+ deponun ana dizinine (root) yukleyin. package.json gerekmez.
